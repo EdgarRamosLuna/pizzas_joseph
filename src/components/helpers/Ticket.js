@@ -10,9 +10,9 @@ import GlobalStyle from "../../styles/GlobalStyles";
 import { TicketS } from "../../styles/Ticket";
 
 const Ticket = ({
-  storeName = `BROTHER'S pizzas`,
-  storeAddress = `Calle Juan Antonio de la Fuente # 149 centro. San Pedro Coahuila CP 27800`,
-  storePhone = `872 772 5294`
+  storeName = `PIZZAS JOSEPPH`,
+  storeAddress = `Calle Heroico Colegio Militar S/N, casi esquina con Ocampo`,
+  storePhone = `842 422 0123`
 }) => {
   const { baseUrl } = useContext(MainContext);
   const [pdf, setPdf] = useState(null);
